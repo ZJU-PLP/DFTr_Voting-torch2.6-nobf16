@@ -37,3 +37,4 @@ If you find the code useful, please cite our paper.
 
 ## Acknowledgment
 Thanks to the authors for providing the [MP6D](https://github.com/yhan9848/MP6D) dataset. Our code is developed based on [FFB6D](https://github.com/ethnhe/FFB6D) and [Fang](https://github.com/DocF/multispectral-object-detection/tree/main). We thank the authors for providing the source code.
+# DFTr_Voting-torch2.6-nobf16
